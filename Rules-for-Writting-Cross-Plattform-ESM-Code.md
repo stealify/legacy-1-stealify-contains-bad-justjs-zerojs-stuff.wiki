@@ -32,11 +32,12 @@ Project structure should look like
 
 
 ## Build for Android
-Download https://developer.android.com/studio/#command-tools
-export JAVA_OPTS='-XX:+IgnoreUnrecognizedVMOptions --add-modules java.se.ee'
-sdkmanager "platform-tools" "platforms;android-26" "build-tools;27.0.3"
-
-android list sdk --all
-android update sdk -u -a -t android-27
+- install gradle sudo apt-get install gradle
+- Download https://developer.android.com/studio/#command-tools
+- JAVA_OPTS='-XX:+IgnoreUnrecognizedVMOptions --add-modules java.se.ee' sdkmanager "platform-tools" "platforms;android-26" "build-tools;27.0.3"
+- android list sdk --all
+- android update sdk -u -a -t android-27
+- JAVA_OPTS="" ANDROID_HOME="/home/frank/android-sdk" PATH="${PATH}:/home/frank/android-sdk/tools/bin:/home/frank/android-sdk/platform-tools" cordovabuild android --verbose
+- avdmanager create avd -n test -k "system-images;android-25;google_apis;x86"
 
 
