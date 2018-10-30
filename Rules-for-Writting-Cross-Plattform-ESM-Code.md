@@ -31,4 +31,12 @@ Project structure should look like
 
 
 
+## Build for Android
+Download https://developer.android.com/studio/#command-tools
+export JAVA_OPTS='-XX:+IgnoreUnrecognizedVMOptions --add-modules java.se.ee'
+sdkmanager "platform-tools" "platforms;android-26" "build-tools;27.0.3"
+
+android list sdk --all
+android update sdk -u -a -t android-27
+
 
