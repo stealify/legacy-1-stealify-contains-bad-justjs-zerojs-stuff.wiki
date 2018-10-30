@@ -1,0 +1,33 @@
+# Do not do
+- use NPM resolve Algo
+- use CJS
+- Create ESM via Babel or any programatic way out of CJS ESM needs Rethinking!
+
+# Suggestions
+- don't use package managers create your own package self install able
+
+# Do
+- use Always .mjs extension for ESM and .js for CJS
+- If using package.json NPM use main without file ext and module with relativ path and file extension aka URL
+- use Always Relative Paths and keep them intact or rewrite them when bundling or packaging.
+- use ESM Versions where possible even fork and create them!
+
+
+Project structure should look like
+
+- src/*
+- src/frontend (cli,interface, app)
+  - Should Contain also if needed SSR Code
+  - Should Contain Asset Managment
+- src/backend (Data Storage,Api, access point, optional can serve)
+- dist/
+ - should publish individual packages to get consumed directly
+- *
+  - repo tools and packaging as also documentation 
+
+## Special Notes what this Structure Enables
+- Guide Stealify Modules and CJS code.
+
+
+
+
