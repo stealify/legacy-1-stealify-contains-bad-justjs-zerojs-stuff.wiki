@@ -5,6 +5,7 @@
 
 # Suggestions
 - don't use package managers create your own package self install able
+- Simply paste this line sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share} before first command and remove sudo when using npm i -g
 
 # Do
 - use Always .mjs extension for ESM and .js for CJS
